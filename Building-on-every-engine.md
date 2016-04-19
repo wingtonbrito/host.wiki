@@ -8,6 +8,10 @@ For devise: follow these instructions: https://github.com/plataformatec/devise/w
 
 and include this http://stackoverflow.com/questions/12913737/rails-mountable-engine-and-devise
 
+Do all the configurations first then run devise one time 
+
+Then create the views
+
 3. Adding custom fields to engine:
 
 rails g migration add_months_to_host_engine1_users month:string
