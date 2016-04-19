@@ -18,6 +18,7 @@ as suggested here http://stackoverflow.com/questions/31830991/render-custom-view
 
 3. Adding custom fields to engine:
 
-rails g migration add_months_to_host_engine1_users month:string
+rails g migration add_months_to_**host_engine1**_users month:string
 
 add config.scoped_views = true to config/initializers/devise.rb
+
