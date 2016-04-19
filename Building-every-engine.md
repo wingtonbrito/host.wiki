@@ -1,3 +1,5 @@
+## Core engine[Engine name: Core]
+
 1. Add all the gems dependencies to the core engine. Ex: simple_form, devise, and others
 
 Note: Make sure you install [simple_form](https://github.com/plataformatec/simple_form) before devise
@@ -21,4 +23,8 @@ as suggested here http://stackoverflow.com/questions/31830991/render-custom-view
 rails g migration add_months_to_**host_engine1**_users month:string
 
 add config.scoped_views = true to config/initializers/devise.rb
+
+## Ecommerce Engine [Engine name: Shopping]
+
+https://guides.spreecommerce.com/release_notes/spree_1_0_0.html
 
