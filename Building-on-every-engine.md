@@ -4,3 +4,9 @@ Note: Make sure you install simple_form before devise
 
 2. Create your signup pages on the core engine:
 
+
+3. Adding custom fields to engine:
+
+rails g migration add_months_to_host_engine1_users month:string
+
+
