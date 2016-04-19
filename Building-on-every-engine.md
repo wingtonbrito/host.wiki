@@ -4,6 +4,9 @@ Note: Make sure you install simple_form before devise
 
 2. Create your signup pages on the core engine:
 
+For devise: follow these instructions: https://github.com/plataformatec/devise/wiki/How-To:-Use-devise-inside-a-mountable-engine.
+
+and include this http://stackoverflow.com/questions/12913737/rails-mountable-engine-and-devise
 
 3. Adding custom fields to engine:
 
