@@ -12,6 +12,10 @@ Do all the configurations first then run devise one time
 
 Then create the views
 
+unfortunately for now to create the views on a mountable engine I have to run rails g devise:views and use that
+
+as suggested here http://stackoverflow.com/questions/31830991/render-custom-views-instead-of-default-devise-views-rails
+
 3. Adding custom fields to engine:
 
 rails g migration add_months_to_host_engine1_users month:string
