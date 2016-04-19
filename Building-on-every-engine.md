@@ -9,4 +9,4 @@ Note: Make sure you install simple_form before devise
 
 rails g migration add_months_to_host_engine1_users month:string
 
-
+add config.scoped_views = true to config/initializers/devise.rb
