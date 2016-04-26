@@ -8,6 +8,7 @@ Note: Make sure you install [simple_form](https://github.com/plataformatec/simpl
 
 For devise: follow these instructions: https://github.com/plataformatec/devise/wiki/How-To:-Use-devise-inside-a-mountable-engine.
 
+add **require "devise"** on lib/ENGINE_NAME.rb
 and include this http://stackoverflow.com/questions/12913737/rails-mountable-engine-and-devise
 
 Do all the configurations first then run devise one time 
