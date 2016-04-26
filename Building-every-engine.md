@@ -12,11 +12,10 @@ and include this http://stackoverflow.com/questions/12913737/rails-mountable-eng
 
 Do all the configurations first then run devise one time 
 
-Then create the views
+**Then generate the views**
 
-unfortunately for now to create the views on a mountable engine I have to run rails g devise:views and use that
+NOTE!! You will need to include **require 'simple_form'** in /lib/YOUR_ENGINE/engine.rb right after **module** definition
 
-as suggested here http://stackoverflow.com/questions/31830991/render-custom-views-instead-of-default-devise-views-rails
 
 3. Adding custom fields to engine:
 
