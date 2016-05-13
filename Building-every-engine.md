@@ -24,7 +24,35 @@ rails g migration add_months_to_**host_engine1**_users month:string
 
 add config.scoped_views = true to config/initializers/devise.rb
 
-## Ecommerce Engine [Engine name: Shopping]
+## Installing Spree on an Engine
+
+###NOTE:
+
+Need to add:
+
+config/application.rb
+
+db/seed.rd
+
+install these gem first:
+
+# Use CoffeeScript for .coffee assets and views
+gem 'coffee-rails', '~> 4.1.0'
+
+gem 'sass-rails'
+
+Dont run the migration use: 
+
+rails g spree:install --user_class=Spree::User --migrate=false --sample=false --seed=false
+
+Then follow this installation process for spree https://github.com/spree/spree
+
+ERROR:
+
+rake aborted!
+Don't know how to build task 'railties:install:migrations' (see --tasks)
+
+
 
 https://guides.spreecommerce.com/release_notes/spree_1_0_0.html
 
