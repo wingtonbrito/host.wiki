@@ -1,3 +1,6 @@
+###Commmand
+rails plugin new blorgh --mountable -d mysql
+
 ## Core engine[Engine name: Core]
 
 1. Add all the gems dependencies to the core engine. Ex: simple_form, devise, and others
